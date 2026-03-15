@@ -1,8 +1,4 @@
-Get-ChildItem -path C:\Users\adamc\Work\HomeLab\Powershell -Filter *.ps1 -Recurse | ForEach-Object {. $_.FullName}
-Set-Location -Path C:\Users\adamc\Work\HomeLab
-python -m pip install --upgrade pip pandas numpy matplotlib django
+Get-ChildItem -path C:\Users\$env:USERNAME\Work\import_Profile -Filter *.ps1 -Recurse | ForEach-Object {. $_.FullName}
+Set-Location -Path C:\Users\$env:USERNAME\Work
 Clear-Host
-$text = @' 
-Have a nice day! 
-'@
-Write-host $text
+Write-Host "Welcome $env:USERNAME, Happy Scripting!"
